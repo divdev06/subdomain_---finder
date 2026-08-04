@@ -1,0 +1,15 @@
+www
+mail
+ftp
+api
+admin
+blog
+dev
+test
+staging
+shop
+login
+portal
+docs
+support
+cdn
